@@ -1,33 +1,40 @@
 # SEO España — Iberomundo Viajes
 
-Rama: `seo-iberomundo-espana-optimizacion` · Fecha: 2026-12-16 · Sin merge: revisar en PR antes de publicar.
+Rama: `seo-iberomundo-espana-optimizacion` · Fecha: 2026-12-16 · Sin merge: revisar en PR #1 antes de publicar.
+
+## Dirección unificada (NAP)
+- Dirección única: **Calle Imagen 3, Puente de Vallecas, 28018 Madrid**.
+- Aplicada en schema `TravelAgency` de Colombia, Ecuador, Perú, Bolivia, vuelos a plazos y páginas de rutas. La portada ya la usaba.
 
 ## Fase 1 — Técnica e indexación (implementada)
-- `lang="es-ES"` en portada, Colombia, Ecuador, Perú, Bolivia y vuelos a plazos.
-- `hreflang="x-default"` junto a `hreflang="es-ES"` en las páginas de destino y plazos (la portada ya lo tenía).
-- Canonical y robots ya correctos; sin cambios.
-- `sitemap.xml`: `lastmod` actualizado a 2026-12-16 en las 6 URLs.
-- `robots.txt` ya permite todo y declara el sitemap; sin cambios.
+- `lang="es-ES"` y `hreflang="x-default"` en las páginas principales y de rutas.
+- Canonical y robots correctos; `robots.txt` declara el sitemap.
+- `sitemap.xml`: 11 URLs (6 principales + 5 rutas), `lastmod` 2026-12-16.
 
 ## Fase 2 — On-page y social (implementada)
-- `og:image:alt` y `twitter:image:alt` en Colombia, Ecuador, Perú, Bolivia y plazos; `twitter:image:alt` en portada.
-- Títulos y descripciones ya orientados a España («desde España», «a plazos», maleta); se mantienen para no perder posicionamiento.
+- `og:image:alt` y `twitter:image:alt` en destino, plazos y rutas.
+- Títulos y descripciones orientados a España, ruta y pago a plazos.
 
 ## Fase 3 — Datos estructurados (implementada)
-- Nodo `TravelAgency` con `@id` `https://www.iberomundoviajes.com/#agency` (el mismo de la portada) en el `@graph` de Colombia, Ecuador, Perú, Bolivia y plazos: teléfono +34 697 79 78 58, `areaServed` España, dirección de Madrid y horario lunes a domingo 10:00–23:00.
-- Se mantienen `BreadcrumbList` y `FAQPage` existentes.
+- `TravelAgency` con `@id` `#agency`, dirección Imagen 3, teléfono +34 697 79 78 58, `areaServed` España y horario 10:00–23:00.
+- `BreadcrumbList` y `FAQPage` en destino y rutas.
 
 ## Fase 4 — Enlazado interno (implementada)
-- Sección «Otros vuelos desde España a plazos» antes del footer en Colombia, Ecuador, Perú y Bolivia, enlazando a los otros tres destinos y a `/vuelos-a-plazos-fliinow.html` con textos ancla descriptivos.
+- «Otros vuelos desde España a plazos» en Colombia, Ecuador, Perú y Bolivia.
+- Cada ruta enlaza a su país, a las demás rutas y a vuelos a plazos.
+
+## Fase 5 — Páginas de rutas, simulador, WhatsApp y móvil (implementada)
+- Nuevas páginas: `vuelos-madrid-cali.html`, `vuelos-madrid-quito.html`, `vuelos-madrid-guayaquil.html`, `vuelos-madrid-lima.html` y `vuelos-madrid-santa-cruz.html`.
+- Cada ruta incluye hero, simulador de cuota (precio y 3/6/9/12 meses, mismo criterio orientativo que la página de plazos), FAQ, enlazado interno y footer con Imagen 3.
+- WhatsApp con mensaje prellenado por ruta y desde el simulador con precio, plazo y cuota.
+- Móvil: diseño responsive, botones a ancho completo y barra fija inferior de WhatsApp solo en móvil (`sm:hidden`), también en la página de plazos.
 
 ## Pendiente antes / después del merge
-1. NAP: unificar dirección. El schema de portada usa «C. de los Reyes, 5, Oficina 8, Centro, 28015 Madrid» y los footers/FAQ usan «Calle Imagen 3, Puente de Vallecas, 28018 Madrid». Confirmar la correcta y aplicarla en web, schema y Google Business Profile.
-2. Validar JSON-LD en Rich Results Test y Schema Markup Validator tras desplegar.
-3. Search Console y Bing Webmaster: reenviar sitemap y solicitar indexación de las 6 URLs; revisar cobertura e hreflang.
-4. Rendimiento: medir Core Web Vitals; valorar sustituir Tailwind CDN e imágenes de Unsplash por recursos propios optimizados (WebP/AVIF, width/height).
-5. Contenido: páginas por ruta (Madrid–Cali, Madrid–Quito, Madrid–Guayaquil, Madrid–Lima, Madrid–Santa Cruz) si se quiere captar esas búsquedas sin canibalizar las de país.
-6. Autoridad: reseñas reales, perfiles sociales enlazados con `sameAs` y enlaces locales de España.
+1. Validar JSON-LD en Rich Results Test y Schema Markup Validator con la preview o tras desplegar.
+2. Search Console y Bing Webmaster: reenviar sitemap y solicitar indexación de las 11 URLs.
+3. Core Web Vitals; valorar recursos propios optimizados frente a Tailwind CDN e imágenes de Unsplash.
+4. Google Business Profile y reseñas con la misma dirección Imagen 3; añadir `sameAs` social verificado.
 
 ## Verificación
-- Revisar el diff del PR archivo a archivo.
-- Tras el merge y despliegue: comprobar código fuente (es-ES, x-default, TravelAgency), sitemap y robots en vivo.
+- Revisar diff y checks de la PR #1; probar preview en móvil y escritorio: simulador, botones WhatsApp y barra fija.
+- Tras el merge: comprobar rutas, sitemap y robots en vivo.
