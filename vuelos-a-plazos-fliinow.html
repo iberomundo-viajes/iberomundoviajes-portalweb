@@ -268,7 +268,7 @@
                             <span class="text-xs uppercase font-bold text-slate-400 tracking-wider">Cuota Mensual Aproximada</span>
                             <div id="monthlyEstimate" class="text-4xl sm:text-5xl font-black text-brand-accent my-3">127 €<span class="text-xs text-slate-400 font-normal">/mes</span></div>
                             <p class="text-xs text-slate-400 mb-5">Estimación en <span id="calcMonths">6</span> meses con Fliinow (*sujeto a evaluación crediticia de la financiera).</p>
-                            <a id="calcWhatsappLink"
+                            <div class="mt-6 overflow-x-auto text-left"><h3 class="font-black text-white">Desglose mes a mes</h3><p class="text-sm text-slate-400 mt-1">Total orientativo: <span id="breakdownTotal" class="font-bold text-white">—</span></p><table class="w-full text-sm text-slate-300 mt-2"><thead><tr class="text-slate-400"><th class="py-2 pr-3">Mes</th><th class="py-2 pr-3">Cuota</th><th class="py-2 pr-3">Pagado</th><th class="py-2">Pendiente</th></tr></thead><tbody id="monthlyBreakdown"></tbody></table></div><a id="calcWhatsappLink"
                                href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes,%20calcul%C3%A9%20un%20vuelo%20de%20700%E2%82%AC%20en%206%20meses%20con%20Fliinow%20y%20quiero%20cotizar."
                                target="_blank" rel="noopener noreferrer"
                                class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-xl text-sm transition flex items-center justify-center space-x-2">
@@ -478,7 +478,7 @@
             const factor = 1 + (selectedMonths * 0.015);
             const monthly = Math.round((amount * factor) / selectedMonths);
             document.getElementById('monthlyEstimate').innerHTML = `${monthly} €<span class="text-xs text-slate-400 font-normal">/mes</span>`;
-            document.getElementById('calcMonths').textContent = selectedMonths;
+            document.getElementById('calcMonths').textContent = selectedMonths; const total = monthly * selectedMonths; let rows = ''; for (let i = 1; i <= selectedMonths; i++) { rows += '<tr class="border-t border-slate-800"><td class="py-2 pr-3 font-bold text-white">Mes ' + i + '</td><td class="py-2 pr-3">' + monthly.toLocaleString('es-ES') + ' €</td><td class="py-2 pr-3">' + (monthly * i).toLocaleString('es-ES') + ' €</td><td class="py-2">' + (total - monthly * i).toLocaleString('es-ES') + ' €</td></tr>'; } document.getElementById('monthlyBreakdown').innerHTML = rows; document.getElementById('breakdownTotal').textContent = total.toLocaleString('es-ES') + ' €';
 
             const waMsg = `Hola Iberomundo Viajes, calculé un vuelo de ${amount}€ en ${selectedMonths} meses con Fliinow y quiero cotizar.`;
             document.getElementById('calcWhatsappLink').href = `https://wa.me/34697797858?text=${encodeURIComponent(waMsg)}`;
