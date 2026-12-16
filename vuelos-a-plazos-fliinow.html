@@ -484,7 +484,7 @@
             document.getElementById('calcWhatsappLink').href = `https://wa.me/34697797858?text=${encodeURIComponent(waMsg)}`;
         }
 
-        function toggleFaq(id) {
+        updateCalculator(); function toggleFaq(id) {
             const answer = document.getElementById(`faq-answer-${id}`);
             const icon = document.getElementById(`faq-icon-${id}`);
             if (answer.classList.contains('hidden')) {
