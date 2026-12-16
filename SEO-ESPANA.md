@@ -9,7 +9,7 @@ Rama: `seo-iberomundo-espana-optimizacion` · Fecha: 2026-12-16 · Sin merge: re
 ## Fase 1 — Técnica e indexación (implementada)
 - `lang="es-ES"` y `hreflang="x-default"` en las páginas principales y de rutas.
 - Canonical y robots correctos; `robots.txt` declara el sitemap.
-- `sitemap.xml`: 11 URLs (6 principales + 5 rutas), `lastmod` 2026-12-16.
+- `sitemap.xml`: 13 URLs (6 principales + 7 rutas), `lastmod` 2026-12-16.
 
 ## Fase 2 — On-page y social (implementada)
 - `og:image:alt` y `twitter:image:alt` en destino, plazos y rutas.
@@ -21,17 +21,17 @@ Rama: `seo-iberomundo-espana-optimizacion` · Fecha: 2026-12-16 · Sin merge: re
 
 ## Fase 4 — Enlazado interno (implementada)
 - «Otros vuelos desde España a plazos» en Colombia, Ecuador, Perú y Bolivia.
-- Cada ruta enlaza a su país, a las demás rutas y a vuelos a plazos.
+- Cada ruta enlaza a su país, a las demás rutas —incluidas Bogotá y Medellín— y a vuelos a plazos. Colombia enlaza a Bogotá, Medellín y Cali.
 
 ## Fase 5 — Páginas de rutas, simulador, WhatsApp y móvil (implementada)
-- Nuevas páginas: `vuelos-madrid-cali.html`, `vuelos-madrid-quito.html`, `vuelos-madrid-guayaquil.html`, `vuelos-madrid-lima.html` y `vuelos-madrid-santa-cruz.html`.
-- Cada ruta incluye hero, simulador de cuota (precio y 3/6/9/12 meses, mismo criterio orientativo que la página de plazos), FAQ, enlazado interno y footer con Imagen 3.
+- Nuevas páginas: `vuelos-madrid-bogota.html`, `vuelos-madrid-medellin.html`, `vuelos-madrid-cali.html`, `vuelos-madrid-quito.html`, `vuelos-madrid-guayaquil.html`, `vuelos-madrid-lima.html` y `vuelos-madrid-santa-cruz.html`.
+- Cada ruta incluye hero, simulador de cuota con desglose mes a mes —cuota, pagado y pendiente— (precio y 3/6/9/12 meses, mismo criterio orientativo que la página de plazos, que también muestra el desglose mes a mes con su total), FAQ, enlazado interno y footer con Imagen 3.
 - WhatsApp con mensaje prellenado por ruta y desde el simulador con precio, plazo y cuota.
 - Móvil: diseño responsive, botones a ancho completo y barra fija inferior de WhatsApp solo en móvil (`sm:hidden`), también en la página de plazos.
 
 ## Pendiente antes / después del merge
 1. Validar JSON-LD en Rich Results Test y Schema Markup Validator con la preview o tras desplegar.
-2. Search Console y Bing Webmaster: reenviar sitemap y solicitar indexación de las 11 URLs.
+2. Search Console y Bing Webmaster: reenviar sitemap y solicitar indexación de las 13 URLs.
 3. Core Web Vitals; valorar recursos propios optimizados frente a Tailwind CDN e imágenes de Unsplash.
 4. Google Business Profile y reseñas con la misma dirección Imagen 3; añadir `sameAs` social verificado.
 
