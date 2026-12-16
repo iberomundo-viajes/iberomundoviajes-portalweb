@@ -25,8 +25,8 @@ Rama: `seo-iberomundo-espana-optimizacion` · Fecha: 2026-12-16 · Sin merge: re
 
 ## Fase 5 — Páginas de rutas, simulador, WhatsApp y móvil (implementada)
 - Nuevas páginas: `vuelos-madrid-bogota.html`, `vuelos-madrid-medellin.html`, `vuelos-madrid-cali.html`, `vuelos-madrid-quito.html`, `vuelos-madrid-guayaquil.html`, `vuelos-madrid-lima.html` y `vuelos-madrid-santa-cruz.html`.
-- Cada ruta incluye hero, simulador de cuota con desglose mes a mes —cuota, pagado y pendiente— (precio y 3/6/9/12 meses, mismo criterio orientativo que la página de plazos, que también muestra el desglose mes a mes con su total), FAQ, enlazado interno y footer con Imagen 3.
-- WhatsApp con mensaje prellenado por ruta y desde el simulador con precio, plazo y cuota.
+- Cada ruta incluye hero, simulador de cuota **sin recargo** con desglose mes a mes —cuota, pagado y pendiente; el total coincide con el precio— (precio y 3/6/9/12 meses, mismo criterio que la página de plazos) y **plan directo Iberomundo** con fecha de salida y calendario mes a mes cuyo último pago queda 45 días antes de la salida, con aviso si el primer pago ya venció, FAQ, enlazado interno y footer con Imagen 3.
+- WhatsApp con mensaje prellenado por ruta, desde el simulador sin recargo con precio, plazo y cuota, y desde el plan directo con salida, primer pago y último pago (45 días antes).
 - Móvil: diseño responsive, botones a ancho completo y barra fija inferior de WhatsApp solo en móvil (`sm:hidden`), también en la página de plazos.
 
 ## Pendiente antes / después del merge
