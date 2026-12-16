@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es-ES" class="scroll-smooth">
 <head> <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-TT994VS70J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-TT994VS70J'); </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,6 +17,7 @@
 
     <link rel="canonical" href="https://www.iberomundoviajes.com/vuelos-a-plazos-fliinow.html">
     <link rel="alternate" hreflang="es-ES" href="https://www.iberomundoviajes.com/vuelos-a-plazos-fliinow.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.iberomundoviajes.com/vuelos-a-plazos-fliinow.html">
 
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230B2545'/%3E%3Ccircle cx='50' cy='50' r='36' stroke='%23ffffff' stroke-width='4' fill='none' opacity='0.35'/%3E%3Cpath d='M 16,64 A 40,30 0 0,1 84,36' stroke='%23F97316' stroke-width='5' fill='none'/%3E%3Cpath d='M 78,31 L 88,27 L 83,37 Z' fill='%23F97316'/%3E%3C/svg%3E">
 
@@ -29,6 +30,8 @@
     <meta property="og:description" content="Agencia de viajes en España con clientes en todo el país y oficina en Madrid. Vuelos a Colombia, Ecuador, Perú y Bolivia desde España a plazos, con maleta incluida. Cotiza por WhatsApp.">
     <meta property="og:image" content="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80">
 
+    <meta property="og:image:alt" content="Vuelos a plazos desde España con Fliinow e Iberomundo Viajes">
+    <meta name="twitter:image:alt" content="Vuelos a plazos desde España con Fliinow e Iberomundo Viajes">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Vuelos a plazos desde España con maleta incluida | Iberomundo Viajes">
     <meta name="twitter:description" content="Agencia de viajes en España con clientes en todo el país y oficina en Madrid. Vuelos a Colombia, Ecuador, Perú y Bolivia desde España a plazos, con maleta incluida. Cotiza por WhatsApp.">
@@ -39,6 +42,7 @@
     {
       "@context": "https://schema.org",
       "@graph": [
+        {"@type": "TravelAgency", "@id": "https://www.iberomundoviajes.com/#agency", "name": "Iberomundo Viajes", "url": "https://www.iberomundoviajes.com/", "telephone": "+34 697 79 78 58", "areaServed": {"@type": "Country", "name": "España"}, "address": {"@type": "PostalAddress", "streetAddress": "Calle Imagen 3, Puente de Vallecas", "postalCode": "28018", "addressLocality": "Madrid", "addressCountry": "ES"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "23:00"}},
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
@@ -262,9 +266,11 @@
 
                         <div class="bg-white/5 border border-white/10 rounded-2xl p-6 text-center flex flex-col justify-center items-center">
                             <span class="text-xs uppercase font-bold text-slate-400 tracking-wider">Cuota Mensual Aproximada</span>
-                            <div id="monthlyEstimate" class="text-4xl sm:text-5xl font-black text-brand-accent my-3">127 €<span class="text-xs text-slate-400 font-normal">/mes</span></div>
-                            <p class="text-xs text-slate-400 mb-5">Estimación en <span id="calcMonths">6</span> meses con Fliinow (*sujeto a evaluación crediticia de la financiera).</p>
-                            <a id="calcWhatsappLink"
+                            <div id="monthlyEstimate" class="text-4xl sm:text-5xl font-black text-brand-accent my-3">—<span class="text-xs text-slate-400 font-normal">/mes</span></div>
+                            <p class="text-xs text-slate-400 mb-5">Estimación en <span id="calcMonths">6</span> meses. Reparto sin costes financieros. Consulta las condiciones reales de Fliinow.</p>
+                            <div class="mt-6 overflow-x-auto text-left"><h3 class="font-black text-white">Desglose mes a mes</h3><p class="text-sm text-slate-400 mt-1">Total orientativo: <span id="breakdownTotal" class="font-bold text-white">—</span></p><table class="w-full text-sm text-slate-300 mt-2"><thead><tr class="text-slate-400"><th class="py-2 pr-3">Mes</th><th class="py-2 pr-3">Cuota</th><th class="py-2 pr-3">Pagado</th><th class="py-2">Pendiente</th></tr></thead><tbody id="monthlyBreakdown"></tbody></table></div><div class="mt-6 border-t border-slate-800 pt-5 text-left"><h3 class="font-black text-white">Plan directo Iberomundo: fechas mes a mes</h3><p class="text-sm text-slate-400 mt-1">Sin recargo en el simulador. Elige tu fecha de salida: el último pago queda 45 días antes.</p><label class="block mt-4 font-bold" for="direct-initial">Pago inicial (€)</label>
+<input id="direct-initial" type="number" inputmode="decimal" min="0" step="0.01" value="0" required class="mt-2 w-full border rounded-xl px-4 py-3 bg-white text-slate-900">
+<label class="block mt-4 text-sm font-bold text-white" for="directo-salida">Fecha de salida</label><input id="directo-salida" min="2000-01-01" max="9999-12-31" type="date" class="mt-2 w-full rounded-xl bg-slate-800 border border-slate-700 text-white px-4 py-3"><p id="directo-resumen" role="status" class="text-sm text-slate-300 mt-3"></p><div class="overflow-x-auto"><table class="w-full text-sm text-slate-300 mt-2"><thead><tr class="text-slate-400"><th class="py-2 pr-3">Fecha</th><th class="py-2 pr-3">Cuota</th><th class="py-2 pr-3">Pagado</th><th class="py-2">Pendiente</th></tr></thead><tbody id="directo-desglose"></tbody></table></div><a id="directo-whatsapp" style="display:none" target="_blank" rel="noopener" class="mt-4 block bg-green-500 hover:bg-green-600 text-white text-center font-black px-6 py-3.5 rounded-full">Enviar plan directo por WhatsApp</a></div><a id="calcWhatsappLink"
                                href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes,%20calcul%C3%A9%20un%20vuelo%20de%20700%E2%82%AC%20en%206%20meses%20con%20Fliinow%20y%20quiero%20cotizar."
                                target="_blank" rel="noopener noreferrer"
                                class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-xl text-sm transition flex items-center justify-center space-x-2">
@@ -431,6 +437,7 @@
     </main>
 
     <!-- FOOTER -->
+    
     <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800 text-xs sm:text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
             <div>
@@ -450,8 +457,10 @@
         </div>
     </footer>
 
+    <script src="plan-directo.js"></script>
     <script>
         let selectedMonths = 6;
+        PlanIberomundo.bind(updateCalculator);
 
         function setMonths(months) {
             selectedMonths = months;
@@ -470,16 +479,18 @@
         function updateCalculator() {
             const amount = parseInt(document.getElementById('amountRange').value);
             document.getElementById('amountDisplay').textContent = `${amount.toLocaleString()} €`;
-            const factor = 1 + (selectedMonths * 0.015);
-            const monthly = Math.round((amount * factor) / selectedMonths);
-            document.getElementById('monthlyEstimate').innerHTML = `${monthly} €<span class="text-xs text-slate-400 font-normal">/mes</span>`;
+            const cents = amount * 100;
+            const amounts = PlanIberomundo.split(cents, selectedMonths);
+            document.getElementById('monthlyEstimate').textContent = PlanIberomundo.money(amounts[0]) + '/mes';
             document.getElementById('calcMonths').textContent = selectedMonths;
-
-            const waMsg = `Hola Iberomundo Viajes, calculé un vuelo de ${amount}€ en ${selectedMonths} meses con Fliinow y quiero cotizar.`;
+            PlanIberomundo.table('monthlyBreakdown', cents, amounts);
+            document.getElementById('breakdownTotal').textContent = PlanIberomundo.money(cents);
+            PlanIberomundo.direct(cents, selectedMonths, 'mi vuelo');
+            const waMsg = `Hola Iberomundo Viajes, calculé un vuelo de ${amount}€ en ${selectedMonths} meses con Fliinow, sin recargo en el simulador, y quiero cotizar.`;
             document.getElementById('calcWhatsappLink').href = `https://wa.me/34697797858?text=${encodeURIComponent(waMsg)}`;
         }
 
-        function toggleFaq(id) {
+        updateCalculator(); function toggleFaq(id) {
             const answer = document.getElementById(`faq-answer-${id}`);
             const icon = document.getElementById(`faq-icon-${id}`);
             if (answer.classList.contains('hidden')) {
@@ -491,5 +502,10 @@
             }
         }
     </script>
+<!-- WHATSAPP MOVIL FIJO -->
+    <div class="fixed bottom-0 inset-x-0 z-50 p-3 bg-white/95 backdrop-blur border-t border-slate-200 sm:hidden">
+        <a href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes%2C%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer" class="block text-center bg-brand-whatsapp text-white font-bold py-3.5 px-6 rounded-xl">Cotizar por WhatsApp</a>
+    </div>
+    <div class="h-20 sm:hidden" aria-hidden="true"></div>
 </body>
 </html>

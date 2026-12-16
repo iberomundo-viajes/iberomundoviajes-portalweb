@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es-ES" class="scroll-smooth">
 <head>     <!-- Google tag (gtag.js) -->     <script async src="https://www.googletagmanager.com/gtag/js?id=G-TT994VS70J"></script>     <script>       window.dataLayer = window.dataLayer || [];       function gtag(){dataLayer.push(arguments);}       gtag('js', new Date());       gtag('config', 'G-TT994VS70J');     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -38,6 +38,7 @@
     <meta property="og:image:alt" content="Iberomundo Viajes, agencia de viajes en España con oficina en Madrid">
 
     <!-- TWITTER / X CARD -->
+    <meta name="twitter:image:alt" content="Iberomundo Viajes, agencia de viajes en España con oficina en Madrid">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Vuelos a Colombia, Ecuador, Perú y Bolivia desde España a plazos | Iberomundo Viajes">
     <meta name="twitter:description" content="Agencia de viajes en España con clientes en todo el país y oficina en Madrid. Vuelos a Colombia, Ecuador, Perú y Bolivia desde España a plazos, con maleta incluida. Cotiza por WhatsApp.">
@@ -660,8 +661,8 @@
 
                     <div class="bg-white/5 border border-white/10 rounded-2xl p-6 text-center flex flex-col justify-center items-center">
                         <span class="text-xs uppercase font-bold text-slate-400 tracking-wider">Cuota Mensual Estimada</span>
-                        <div id="monthlyEstimate" class="text-4xl sm:text-5xl font-black text-brand-accent my-3">208 €<span class="text-xs text-slate-400 font-normal">/mes</span></div>
-                        <p class="text-xs text-slate-400 mb-4">Calculado sobre <span id="calcMonths">3</span> meses a través de Fliinow (*sujeto a evaluación crediticia final).</p>
+                        <div id="monthlyEstimate" class="text-4xl sm:text-5xl font-black text-brand-accent my-3">—<span class="text-xs text-slate-400 font-normal">/mes</span></div>
+                        <p class="text-xs text-slate-400 mb-4">Ejemplo en <span id="calcMonths">3</span> meses. Reparto sin costes financieros. Consulta las condiciones reales de Fliinow.</p>
                         <a id="calcWhatsappLink" href="https://wa.me/34697797858?text=Hola,%20he%20calculado%20un%20vuelo%20de%20600€%20en%203%20meses%20con%20Fliinow" target="_blank" rel="noopener noreferrer" 
                            class="bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-2.5 px-6 rounded-xl text-sm transition flex items-center space-x-2">
                             <i class="fa-brands fa-whatsapp text-lg"></i>
@@ -1284,6 +1285,7 @@
     </div>
 
     <!-- SCRIPTS INTERACTIVOS -->
+    <script src="plan-directo.js"></script>
     <script>
         // Año dinámico en footer
         document.getElementById('currentYear').textContent = new Date().getFullYear();
@@ -1306,6 +1308,7 @@
 
         // Calculadora estimativa Fliinow
         let selectedMonths = 3;
+        updateCalculator();
 
         function setMonths(months) {
             selectedMonths = months;
@@ -1325,14 +1328,10 @@
         function updateCalculator() {
             const amount = parseInt(document.getElementById('amountRange').value);
             document.getElementById('amountDisplay').textContent = `${amount.toLocaleString()} €`;
-            
-            // Estimación simple con factor financiero para ilustración de cuota Fliinow
-            const factor = 1 + (selectedMonths * 0.015);
-            const monthly = Math.round((amount * factor) / selectedMonths);
-            
-            document.getElementById('monthlyEstimate').innerHTML = `${monthly} €<span class="text-xs text-slate-400 font-normal">/mes</span>`;
+            const cents = amount * 100;
+            const amounts = PlanIberomundo.split(cents, selectedMonths);
+            document.getElementById('monthlyEstimate').textContent = PlanIberomundo.money(amounts[0]) + '/mes';
             document.getElementById('calcMonths').textContent = selectedMonths;
-
             const waMsg = `Hola Iberomundo Viajes, usé el simulador para un vuelo de ${amount}€ en ${selectedMonths} meses con Fliinow. Quisiera consultar disponibilidad.`;
             document.getElementById('calcWhatsappLink').href = `https://wa.me/34697797858?text=${encodeURIComponent(waMsg)}`;
         }
