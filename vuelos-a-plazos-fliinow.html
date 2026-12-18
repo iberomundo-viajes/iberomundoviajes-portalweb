@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es-ES" class="scroll-smooth">
-<head> <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-TT994VS70J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-TT994VS70J'); </script>
+<head> <!-- Google tag (gtag.js) -->  
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -148,8 +148,12 @@
     <style>
         body { font-family: 'Inter', sans-serif; }
     </style>
+<!-- Consent Mode v2 + GA4 solo produccion + click_whatsapp -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});(function(){try{if(localStorage.getItem('ibero_consent')==='granted')gtag('consent','update',{analytics_storage:'granted'});}catch(e){}if(location.hostname==='www.iberomundoviajes.com'){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TT994VS70J';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-TT994VS70J');}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/34697797858"]');if(a&&window.gtag)gtag('event','click_whatsapp',{page_path:location.pathname,ruta_origen:document.body.getAttribute('data-ruta')||location.pathname});});})();</script>
+<style>#ibero-cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#0b2340;color:#fff;padding:16px;border-radius:14px;font-family:system-ui;box-shadow:0 8px 30px rgba(0,0,0,.35)}#ibero-cookies button{margin:8px 8px 0 0;padding:10px 16px;border:0;border-radius:10px;font-weight:700;cursor:pointer}#ibero-cookies a{color:#ffb25e}</style>
+<script>document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('ibero_consent'))return;}catch(e){}var d=document.createElement('div');d.id='ibero-cookies';d.innerHTML='<strong>Cookies</strong><br>Usamos cookies analíticas solo con tu consentimiento. <a href="/politica-de-cookies">Política de cookies</a><br><button id="ic-ok">Aceptar</button><button id="ic-no">Rechazar</button><button id="ic-cfg">Configurar</button><span id="ic-panel" style="display:none"><br><label><input type="checkbox" id="ic-an"> Analíticas</label> <button id="ic-save">Guardar</button></span>';document.body.appendChild(d);function set(v){try{localStorage.setItem('ibero_consent',v)}catch(e){}gtag('consent','update',{analytics_storage:v});d.remove();}document.getElementById('ic-ok').onclick=function(){set('granted')};document.getElementById('ic-no').onclick=function(){set('denied')};document.getElementById('ic-cfg').onclick=function(){document.getElementById('ic-panel').style.display='inline'};document.getElementById('ic-save').onclick=function(){set(document.getElementById('ic-an').checked?'granted':'denied')};});</script>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-accent selection:text-white">
+<body data-ruta="vuelos-a-plazos" class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-accent selection:text-white">
 
     <!-- HEADER -->
     <header class="bg-white/95 backdrop-blur-md shadow-md sticky top-0 z-40">
@@ -178,7 +182,7 @@
                     <a href="#faq-fliinow" class="hover:text-brand-accent transition">Dudas Frecuentes</a>
                 </nav>
 
-                <a href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes,%20quiero%20cotizar%20un%20vuelo%20a%20plazos%20con%20Fliinow"
+                <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20y%20quiero%20informaci%C3%B3n"
                    target="_blank" rel="noopener noreferrer"
                    class="bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl shadow-lg transition flex items-center space-x-2 text-sm">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
@@ -212,7 +216,7 @@
                 </p>
 
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <a href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes%20Espa%C3%B1a.%20Quiero%20consultar%20la%20financiaci%C3%B3n%20de%20mi%20vuelo%20con%20Fliinow.%20%C2%BFQu%C3%A9%20opciones%20tengo%20a%203%2C%206%2C%209%20o%2012%20meses%3F%20Mi%20ruta%20y%20fecha%20de%20salida%20son%3A%20"
+                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20y%20quiero%20informaci%C3%B3n"
                        target="_blank" rel="noopener noreferrer"
                        class="w-full sm:w-auto bg-brand-whatsapp hover:bg-emerald-600 text-white font-extrabold py-4 px-8 rounded-xl shadow-xl transition flex items-center justify-center space-x-2 text-base">
                         <i class="fa-brands fa-whatsapp text-2xl"></i>
@@ -271,7 +275,7 @@
                             <div class="mt-6 overflow-x-auto text-left"><h3 class="font-black text-white">Desglose mes a mes</h3><p class="text-sm text-slate-400 mt-1">Total orientativo: <span id="breakdownTotal" class="font-bold text-white">—</span></p><table class="w-full text-sm text-slate-300 mt-2"><thead><tr class="text-slate-400"><th class="py-2 pr-3">Mes</th><th class="py-2 pr-3">Cuota</th><th class="py-2 pr-3">Pagado</th><th class="py-2">Pendiente</th></tr></thead><tbody id="monthlyBreakdown"></tbody></table></div><div class="mt-6 border-t border-slate-800 pt-5 text-left"><h3 class="font-black text-white">Plan directo Iberomundo: fechas mes a mes</h3><p class="text-sm text-slate-400 mt-1">Sin recargo en el simulador. Elige tu fecha de salida: el último pago queda 45 días antes.</p><label class="block mt-4 font-bold" for="direct-initial">Pago inicial (€)</label>
 <input id="direct-initial" type="number" inputmode="decimal" min="0" step="0.01" value="0" required class="mt-2 w-full border rounded-xl px-4 py-3 bg-white text-slate-900">
 <label class="block mt-4 text-sm font-bold text-white" for="directo-salida">Fecha de salida</label><input id="directo-salida" min="2000-01-01" max="9999-12-31" type="date" class="mt-2 w-full rounded-xl bg-slate-800 border border-slate-700 text-white px-4 py-3"><p id="directo-resumen" role="status" class="text-sm text-slate-300 mt-3"></p><div class="overflow-x-auto"><table class="w-full text-sm text-slate-300 mt-2"><thead><tr class="text-slate-400"><th class="py-2 pr-3">Fecha</th><th class="py-2 pr-3">Cuota</th><th class="py-2 pr-3">Pagado</th><th class="py-2">Pendiente</th></tr></thead><tbody id="directo-desglose"></tbody></table></div><a id="directo-whatsapp" style="display:none" target="_blank" rel="noopener" class="mt-4 block bg-green-500 hover:bg-green-600 text-white text-center font-black px-6 py-3.5 rounded-full">Enviar plan directo por WhatsApp</a></div><a id="calcWhatsappLink"
-                               href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes,%20calcul%C3%A9%20un%20vuelo%20de%20700%E2%82%AC%20en%206%20meses%20con%20Fliinow%20y%20quiero%20cotizar."
+                               href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20y%20quiero%20informaci%C3%B3n"
                                target="_blank" rel="noopener noreferrer"
                                class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-xl text-sm transition flex items-center justify-center space-x-2">
                                 <i class="fa-brands fa-whatsapp text-lg"></i>
@@ -338,7 +342,7 @@
                                 <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-accent mt-1"></i><span>Trámite por WhatsApp desde el móvil en 5 minutos.</span></li>
                             </ul>
                         </div>
-                        <a href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes%20Espa%C3%B1a.%20Quiero%20consultar%20la%20financiaci%C3%B3n%20de%20mi%20vuelo%20con%20Fliinow.%20%C2%BFQu%C3%A9%20opciones%20tengo%20a%203%2C%206%2C%209%20o%2012%20meses%3F%20Mi%20ruta%20y%20fecha%20de%20salida%20son%3A%20" target="_blank" rel="noopener noreferrer"
+                        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener noreferrer"
                            class="w-full bg-brand-accent hover:bg-orange-600 text-white font-bold py-3.5 rounded-xl text-center block transition">
                             Consultar financiación
                         </a>
@@ -354,7 +358,7 @@
                                 <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-whatsapp mt-1"></i><span>El viaje debe estar totalmente pagado como tarde 45 días antes de la salida. Por ejemplo, si tu vuelo sale el 15 de agosto, la fecha límite para pagar el total es el 1 de julio.</span></li>
                             </ul>
                         </div>
-                        <a href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes%20Espa%C3%B1a.%20Quiero%20pedir%20mi%20calendario%20de%20pagos%20con%20el%20plan%20mensual%20directo%20de%20Iberomundo.%20Mi%20ruta%20y%20fecha%20de%20salida%20son%3A%20" target="_blank" rel="noopener noreferrer"
+                        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener noreferrer"
                            class="w-full bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 rounded-xl text-center block transition">
                             Pedir mi calendario de pagos
                         </a>
@@ -444,7 +448,7 @@
                 <a href="/" class="text-lg font-black text-white tracking-wider">IBEROMUNDO VIAJES</a>
                 <p class="text-slate-400 mt-1">Calle Imagen 3, Puente de Vallecas, 28018 Madrid · Todos los días 10:00 a 23:00 h</p>
                 <p class="text-slate-400 mt-1">
-                    WhatsApp: <a href="https://wa.me/34697797858" target="_blank" rel="noopener noreferrer" class="text-white font-bold">+34 697 79 78 58</a> ·
+                    WhatsApp: <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="text-white font-bold">+34 697 79 78 58</a> ·
                     Email: <a href="mailto:info@iberomundoviajes.com" class="hover:text-white">info@iberomundoviajes.com</a>
                 </p>
             </div>
@@ -487,7 +491,7 @@
             document.getElementById('breakdownTotal').textContent = PlanIberomundo.money(cents);
             PlanIberomundo.direct(cents, selectedMonths, 'mi vuelo');
             const waMsg = `Hola Iberomundo Viajes, calculé un vuelo de ${amount}€ en ${selectedMonths} meses con Fliinow, sin recargo en el simulador, y quiero cotizar.`;
-            document.getElementById('calcWhatsappLink').href = `https://wa.me/34697797858?text=${encodeURIComponent(waMsg)}`;
+            document.getElementById('calcWhatsappLink').href = `https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20y%20quiero%20informaci%C3%B3n
         }
 
         updateCalculator(); function toggleFaq(id) {
@@ -504,8 +508,8 @@
     </script>
 <!-- WHATSAPP MOVIL FIJO -->
     <div class="fixed bottom-0 inset-x-0 z-50 p-3 bg-white/95 backdrop-blur border-t border-slate-200 sm:hidden">
-        <a href="https://wa.me/34697797858?text=Hola%20Iberomundo%20Viajes%2C%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer" class="block text-center bg-brand-whatsapp text-white font-bold py-3.5 px-6 rounded-xl">Cotizar por WhatsApp</a>
+        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="block text-center bg-brand-whatsapp text-white font-bold py-3.5 px-6 rounded-xl">Cotizar por WhatsApp</a>
     </div>
     <div class="h-20 sm:hidden" aria-hidden="true"></div>
-</body>
+<div style="text-align:center;padding:14px;font-family:system-ui"><strong>4,9 ★ en Google (47 reseñas)</strong><br>“Muy buena atención, diferentes alternativas de viajes y pagos.” · “Excelente atención y muy buenos precios.”</div><div style="text-align:center;padding:18px;font-family:system-ui"><a href="/aviso-legal">Aviso legal</a> · <a href="/politica-de-privacidad">Política de privacidad</a> · <a href="/politica-de-cookies">Política de cookies</a><br>IBEROMUNDO VIAJES · Calle Imagen 3, Puente de Vallecas, 28018 Madrid, España · info@iberomundoviajes.com</div></body>
 </html>
