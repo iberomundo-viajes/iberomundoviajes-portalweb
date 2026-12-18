@@ -1,1 +1,47 @@
-{"redirects":[{"source":"/whatsapp","destination":"https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo","permanent":false},{"source":"/aviso-legal","destination":"/aviso-legal.html","permanent":false},{"source":"/politica-de-privacidad","destination":"/politica-de-privacidad.html","permanent":false},{"source":"/politica-de-cookies","destination":"/politica-de-cookies.html","permanent":false},{"source":"/contacto","destination":"/contacto.html","permanent":false}]}
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/whatsapp",
+      "destination": "https://wa.me/34697797858?text=Hola%2C%20vi%20la%20ruta%20%2Fwhatsapp%20de%20la%20web%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos",
+      "permanent": false
+    },
+    {
+      "source": "/vuelos-a-plazos",
+      "destination": "/vuelos-a-plazos-fliinow",
+      "permanent": true
+    },
+    {
+      "source": "/vuelos-a-colombia",
+      "destination": "/vuelos-madrid-colombia",
+      "permanent": true
+    },
+    {
+      "source": "/vuelos-a-ecuador",
+      "destination": "/vuelos-espana-ecuador",
+      "permanent": true
+    },
+    {
+      "source": "/vuelos-a-peru",
+      "destination": "/vuelos-espana-peru",
+      "permanent": true
+    },
+    {
+      "source": "/vuelos-a-bolivia",
+      "destination": "/vuelos-espana-bolivia",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/whatsapp",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
+}

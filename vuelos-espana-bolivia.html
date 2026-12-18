@@ -15,7 +15,7 @@
     <meta name="geo.region" content="ES-MD">
     <meta name="geo.placename" content="España">
 
-    <link rel="canonical" href="https://www.iberomundoviajes.com/vuelos-espana-bolivia.html">
+    <link rel="canonical" href="https://www.iberomundoviajes.com/vuelos-espana-bolivia">
     <link rel="alternate" hreflang="es-ES" href="https://www.iberomundoviajes.com/vuelos-espana-bolivia.html">
     <link rel="alternate" hreflang="x-default" href="https://www.iberomundoviajes.com/vuelos-espana-bolivia.html">
 
@@ -42,7 +42,6 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-        {"@type": "TravelAgency", "@id": "https://www.iberomundoviajes.com/#agency", "name": "Iberomundo Viajes", "url": "https://www.iberomundoviajes.com/", "telephone": "+34 697 79 78 58", "areaServed": {"@type": "Country", "name": "España"}, "address": {"@type": "PostalAddress", "streetAddress": "Calle Imagen 3, Puente de Vallecas", "postalCode": "28018", "addressLocality": "Madrid", "addressCountry": "ES"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "23:00"}},
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
@@ -99,7 +98,7 @@
     }
   ]
 }
-    </script>
+</script>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -132,10 +131,25 @@
     <style>
         body { font-family: 'Inter', sans-serif; }
     </style>
-<!-- Consent Mode v2 + GA4 solo produccion + click_whatsapp -->
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});(function(){try{if(localStorage.getItem('ibero_consent')==='granted')gtag('consent','update',{analytics_storage:'granted'});}catch(e){}if(location.hostname==='www.iberomundoviajes.com'){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TT994VS70J';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-TT994VS70J');}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/34697797858"]');if(a&&window.gtag)gtag('event','click_whatsapp',{page_path:location.pathname,ruta_origen:document.body.getAttribute('data-ruta')||location.pathname});});})();</script>
-<style>#ibero-cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#0b2340;color:#fff;padding:16px;border-radius:14px;font-family:system-ui;box-shadow:0 8px 30px rgba(0,0,0,.35)}#ibero-cookies button{margin:8px 8px 0 0;padding:10px 16px;border:0;border-radius:10px;font-weight:700;cursor:pointer}#ibero-cookies a{color:#ffb25e}</style>
-<script>document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('ibero_consent'))return;}catch(e){}var d=document.createElement('div');d.id='ibero-cookies';d.innerHTML='<strong>Cookies</strong><br>Usamos cookies analíticas solo con tu consentimiento. <a href="/politica-de-cookies">Política de cookies</a><br><button id="ic-ok">Aceptar</button><button id="ic-no">Rechazar</button><button id="ic-cfg">Configurar</button><span id="ic-panel" style="display:none"><br><label><input type="checkbox" id="ic-an"> Analíticas</label> <button id="ic-save">Guardar</button></span>';document.body.appendChild(d);function set(v){try{localStorage.setItem('ibero_consent',v)}catch(e){}gtag('consent','update',{analytics_storage:v});d.remove();}document.getElementById('ic-ok').onclick=function(){set('granted')};document.getElementById('ic-no').onclick=function(){set('denied')};document.getElementById('ic-cfg').onclick=function(){document.getElementById('ic-panel').style.display='inline'};document.getElementById('ic-save').onclick=function(){set(document.getElementById('ic-an').checked?'granted':'denied')};});</script>
+<!-- Consent Mode v2 + GA4 solo produccion + no_ga + click_whatsapp -->
+<script>(function(){try{var p=new URLSearchParams(location.search);if(p.get('no_ga')==='1')localStorage.setItem('ibero_no_ga','1');if(p.get('no_ga')==='0')localStorage.removeItem('ibero_no_ga');}catch(e){}
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+var noGa=false;try{noGa=localStorage.getItem('ibero_no_ga')==='1';if(localStorage.getItem('ibero_consent')==='granted')gtag('consent','update',{analytics_storage:'granted'});}catch(e){}
+window.__iberoNoGa=noGa;
+if(!noGa&&location.hostname==='www.iberomundoviajes.com'){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TT994VS70J';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-TT994VS70J');}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/34697797858"]');if(a&&!window.__iberoNoGa&&location.hostname==='www.iberomundoviajes.com')gtag('event','click_whatsapp',{page_path:location.pathname,ruta_origen:(document.body&&document.body.getAttribute('data-ruta'))||location.pathname});});
+document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('ibero_consent'))return;}catch(e){}
+var d=document.createElement('div');d.id='ibero-cookies';d.setAttribute('role','dialog');d.setAttribute('aria-label','Consentimiento de cookies');
+d.innerHTML='<strong>Cookies</strong><br>Usamos cookies analíticas solo con tu consentimiento. <a href="/politica-de-cookies">Política de cookies</a><br><button type="button" id="ic-ok">Aceptar</button><button type="button" id="ic-no">Rechazar</button><button type="button" id="ic-cfg">Configurar</button><span id="ic-panel" style="display:none"><br><label><input type="checkbox" id="ic-an"> Cookies analíticas</label> <button type="button" id="ic-save">Guardar configuración</button></span>';
+document.body.appendChild(d);
+function set(v){try{localStorage.setItem('ibero_consent',v)}catch(e){}gtag('consent','update',{analytics_storage:v});d.remove();}
+document.getElementById('ic-ok').onclick=function(){set('granted')};
+document.getElementById('ic-no').onclick=function(){set('denied')};
+document.getElementById('ic-cfg').onclick=function(){document.getElementById('ic-panel').style.display='inline'};
+document.getElementById('ic-save').onclick=function(){set(document.getElementById('ic-an').checked?'granted':'denied')};});
+})();</script>
+<style>#ibero-cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;background:#0b2340;color:#fff;padding:16px;border-radius:14px;font-family:system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.35);max-width:720px;margin:auto}#ibero-cookies button{margin:8px 8px 0 0;padding:10px 16px;border:0;border-radius:10px;font-weight:700;cursor:pointer}#ibero-cookies a{color:#ffb25e}</style>
 </head>
 <body data-ruta="bolivia" class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-accent selection:text-white">
 
@@ -162,11 +176,11 @@
                 <nav aria-label="Navegación" class="hidden md:flex items-center space-x-8 font-semibold text-slate-700 text-sm">
                     <a href="/" class="hover:text-brand-accent transition">Inicio y Buscador</a>
                     <a href="#destinos-bolivia" class="hover:text-brand-accent transition">Ciudades de Bolivia</a>
-                    <a href="/vuelos-a-plazos-fliinow.html" class="hover:text-brand-accent transition">Pago a Plazos Fliinow</a>
+                    <a href="/vuelos-a-plazos-fliinow" class="hover:text-brand-accent transition">Pago a Plazos Fliinow</a>
                     <a href="#faq-bolivia" class="hover:text-brand-accent transition">Dudas Frecuentes</a>
                 </nav>
 
-                <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia"
+                <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos"
                    target="_blank" rel="noopener noreferrer"
                    class="bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl shadow-lg transition flex items-center space-x-2 text-sm">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
@@ -175,7 +189,7 @@
                 </a>
             </div>
         </div>
-    </header>
+    </header><section style="background:#fff7ed;border-bottom:3px solid #f97316;text-align:center;padding:20px 16px;font-family:system-ui,sans-serif"><p style="margin:0 0 8px;font-size:1.15rem;font-weight:800">Vuelos Madrid–Santa Cruz, Bolivia, a plazos y financiados</p><p style="max-width:900px;margin:0 auto 14px">Reserva y paga a plazos con atención directa por WhatsApp: financiación con Fliinow en 3, 6, 9 o 12 meses sujeto a aprobación, o plan mensual directo con pago inicial y saldo mes a mes (último pago 45 días antes de la salida). <a href="/vuelos-a-plazos-fliinow" style="font-weight:800">Ver condiciones de vuelos a plazos</a>.</p><a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;font-weight:800;padding:12px 22px;border-radius:999px;text-decoration:none">Cotizar por WhatsApp +34 697 797 858</a><p style="margin:12px 0 0"><strong>4,9 ★ en Google (47 reseñas)</strong></p></section>
 
     <main>
         <!-- HERO BOLIVIA -->
@@ -198,13 +212,13 @@
                 </p>
 
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia"
+                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos"
                        target="_blank" rel="noopener noreferrer"
                        class="w-full sm:w-auto bg-brand-whatsapp hover:bg-emerald-600 text-white font-extrabold py-4 px-8 rounded-xl shadow-xl transition flex items-center justify-center space-x-2 text-base">
                         <i class="fa-brands fa-whatsapp text-2xl"></i>
                         <span>COTIZAR VUELO A BOLIVIA AHORA</span>
                     </a>
-                    <a href="/vuelos-a-plazos-fliinow.html"
+                    <a href="/vuelos-a-plazos-fliinow"
                        class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold py-4 px-8 rounded-xl transition text-base">
                         Ver las dos formas de pago
                     </a>
@@ -229,7 +243,7 @@
                             <h3 class="text-xl font-black text-brand-blue mt-1 mb-2">Madrid → Santa Cruz de la Sierra (Viru Viru)</h3>
                             <p class="text-sm text-slate-600 mb-5">Cotiza vuelos de Madrid a Santa Cruz de la Sierra (Viru Viru, VVI). Podemos comparar vuelos directos y con escala según tus fechas. Si sales de Barcelona u otra ciudad de España, también revisamos conexiones. Te confirmamos el equipaje según la tarifa.</p>
                         </div>
-                        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia" target="_blank" rel="noopener noreferrer"
+                        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer"
                            class="w-full bg-brand-blue hover:bg-brand-navy text-white font-bold py-3 rounded-xl text-sm text-center block transition">
                             Cotizar Santa Cruz por WhatsApp
                         </a>
@@ -242,7 +256,7 @@
                             <h3 class="text-xl font-black text-brand-blue mt-1 mb-2">España → La Paz (LPB) y Cochabamba</h3>
                             <p class="text-sm text-slate-600 mb-5">Enlazamos tu vuelo internacional con tu tramo nacional para que viajes tranquilo y con pago a plazos disponible.</p>
                         </div>
-                        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia" target="_blank" rel="noopener noreferrer"
+                        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer"
                            class="w-full bg-brand-blue hover:bg-brand-navy text-white font-bold py-3 rounded-xl text-sm text-center block transition">
                             Consultar La Paz y Cochabamba
                         </a>
@@ -255,7 +269,7 @@
                             <h3 class="text-xl font-black mt-1 mb-2">¿Vuelas a Sucre, Tarija o Trinidad?</h3>
                             <p class="text-sm text-slate-200 mb-5">Cotizamos cualquier ciudad de Bolivia saliendo desde Madrid, Barcelona, Valencia, Murcia, Bilbao o cualquier aeropuerto de España.</p>
                         </div>
-                        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia" target="_blank" rel="noopener noreferrer"
+                        <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer"
                            class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 rounded-xl text-sm text-center block transition">
                             Hablar con un Agente
                         </a>
@@ -291,8 +305,8 @@
                 </article>
             </div>
             <div class="flex flex-col sm:flex-row justify-center gap-4 mt-10">
-                <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia" target="_blank" rel="noopener noreferrer" class="bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-xl text-sm text-center block transition">Cotizar Madrid a Santa Cruz a plazos por WhatsApp</a>
-                <a href="/vuelos-a-plazos-fliinow.html" class="bg-brand-blue hover:bg-brand-navy text-white font-bold py-3 px-6 rounded-xl text-sm text-center block transition">Ver cómo funciona el pago a plazos</a>
+                <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer" class="bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-xl text-sm text-center block transition">Cotizar Madrid a Santa Cruz a plazos por WhatsApp</a>
+                <a href="/vuelos-a-plazos-fliinow" class="bg-brand-blue hover:bg-brand-navy text-white font-bold py-3 px-6 rounded-xl text-sm text-center block transition">Ver cómo funciona el pago a plazos</a>
             </div>
         </div>
     </section>
@@ -312,7 +326,7 @@
                         <h3 class="text-xl font-black text-brand-blue mt-1 mb-2">Vuelos de Santa Cruz de la Sierra (VVI) a Madrid y Barcelona</h3>
                         <p class="text-sm text-slate-600 mb-5">¿Viajas desde Santa Cruz de la Sierra (Viru Viru) hacia España? Cotiza tu vuelo a Madrid, Barcelona y otras ciudades de España, de ida o ida y vuelta, con asesoría de equipaje y atención humana antes de emitir tu billete.</p>
                     </div>
-                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia" target="_blank" rel="noopener noreferrer" class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 rounded-xl text-sm text-center transition">Cotizar Santa Cruz a España por WhatsApp</a>
+                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer" class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 rounded-xl text-sm text-center transition">Cotizar Santa Cruz a España por WhatsApp</a>
                 </article>
                 <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
                     <div>
@@ -320,7 +334,7 @@
                         <h3 class="text-xl font-black text-brand-blue mt-1 mb-2">Vuelos de La Paz y Cochabamba a España</h3>
                         <p class="text-sm text-slate-600 mb-5">Si sales de La Paz o Cochabamba, te cotizamos la conexión hacia Madrid, Barcelona y otras ciudades de España según tus fechas, pasajeros y equipaje.</p>
                     </div>
-                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia" target="_blank" rel="noopener noreferrer" class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 rounded-xl text-sm text-center transition">Cotizar La Paz o Cochabamba a España</a>
+                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer" class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 rounded-xl text-sm text-center transition">Cotizar La Paz o Cochabamba a España</a>
                 </article>
                 <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
                     <div>
@@ -328,10 +342,10 @@
                         <h3 class="text-xl font-black text-brand-blue mt-1 mb-2">Vuelos de Sucre, Tarija y otras ciudades de Bolivia a España</h3>
                         <p class="text-sm text-slate-600 mb-5">Cotizamos también desde Sucre, Tarija, Trinidad y otras ciudades de Bolivia hacia Madrid, Barcelona y otras ciudades de España, confirmando importe final y equipaje antes de reservar.</p>
                     </div>
-                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia" target="_blank" rel="noopener noreferrer" class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 rounded-xl text-sm text-center transition">Cotizar Bolivia a España por WhatsApp</a>
+                    <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener noreferrer" class="w-full bg-brand-whatsapp hover:bg-emerald-600 text-white font-bold py-3 rounded-xl text-sm text-center transition">Cotizar Bolivia a España por WhatsApp</a>
                 </article>
                 </div>
-                <p class="text-center text-sm text-slate-600 mt-8">También puedes ver: <a href="/vuelos-madrid-colombia.html" class="font-bold text-brand-blue hover:underline">Vuelos España ↔ Colombia</a> · <a href="/vuelos-espana-ecuador.html" class="font-bold text-brand-blue hover:underline">Vuelos España ↔ Ecuador</a> · <a href="/vuelos-espana-peru.html" class="font-bold text-brand-blue hover:underline">Vuelos España ↔ Perú</a></p>
+                <p class="text-center text-sm text-slate-600 mt-8">También puedes ver: <a href="/vuelos-madrid-colombia" class="font-bold text-brand-blue hover:underline">Vuelos España ↔ Colombia</a> · <a href="/vuelos-espana-ecuador" class="font-bold text-brand-blue hover:underline">Vuelos España ↔ Ecuador</a> · <a href="/vuelos-espana-peru" class="font-bold text-brand-blue hover:underline">Vuelos España ↔ Perú</a></p>
             </div>
         </section>
 
@@ -360,7 +374,7 @@
                         <p class="mt-3 text-sm text-slate-600">Indica la ciudad de salida, las fechas, el número de viajeros, si necesitas regreso y qué equipaje quieres llevar. No hace falta enviar documentos ni datos de pago para pedir la cotización.</p>
                     </details>
                 </div>
-                <p class="mt-6"><a href="/vuelos-a-plazos-fliinow.html" class="text-brand-accent font-bold underline">Ver las dos formas de pago</a></p>
+                <p class="mt-6"><a href="/vuelos-a-plazos-fliinow" class="text-brand-accent font-bold underline">Ver las dos formas de pago</a></p>
             </div>
         </section>
     </main>
@@ -370,10 +384,10 @@
             <h2 class="text-2xl font-black text-brand-blue">Otros vuelos desde España a plazos</h2>
             <p class="text-slate-600 mt-3">Compara también nuestros vuelos desde España a Colombia, Ecuador y Perú, o consulta cómo funciona el pago a plazos con Fliinow.</p>
             <nav aria-label="Otros destinos desde España" class="flex flex-wrap justify-center gap-3 mt-6">
-                <a href="/vuelos-madrid-colombia.html" class="bg-white hover:bg-slate-100 text-brand-blue border border-slate-300 font-bold px-5 py-2.5 rounded-full text-sm transition">Vuelos a Colombia desde España</a>
-                <a href="/vuelos-espana-ecuador.html" class="bg-white hover:bg-slate-100 text-brand-blue border border-slate-300 font-bold px-5 py-2.5 rounded-full text-sm transition">Vuelos a Ecuador desde España</a>
-                <a href="/vuelos-espana-peru.html" class="bg-white hover:bg-slate-100 text-brand-blue border border-slate-300 font-bold px-5 py-2.5 rounded-full text-sm transition">Vuelos a Perú desde España</a>
-                <a href="/vuelos-a-plazos-fliinow.html" class="bg-brand-blue hover:bg-brand-navy text-white font-bold px-5 py-2.5 rounded-full text-sm transition">Vuelos a plazos con Fliinow</a>
+                <a href="/vuelos-madrid-colombia" class="bg-white hover:bg-slate-100 text-brand-blue border border-slate-300 font-bold px-5 py-2.5 rounded-full text-sm transition">Vuelos a Colombia desde España</a>
+                <a href="/vuelos-espana-ecuador" class="bg-white hover:bg-slate-100 text-brand-blue border border-slate-300 font-bold px-5 py-2.5 rounded-full text-sm transition">Vuelos a Ecuador desde España</a>
+                <a href="/vuelos-espana-peru" class="bg-white hover:bg-slate-100 text-brand-blue border border-slate-300 font-bold px-5 py-2.5 rounded-full text-sm transition">Vuelos a Perú desde España</a>
+                <a href="/vuelos-a-plazos-fliinow" class="bg-brand-blue hover:bg-brand-navy text-white font-bold px-5 py-2.5 rounded-full text-sm transition">Vuelos a plazos con Fliinow</a>
             </nav>
         </div>
     </section>
@@ -381,9 +395,9 @@
     <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800 text-sm">
         <div class="max-w-6xl mx-auto px-4">
             <a href="/" class="text-lg font-black text-white">IBEROMUNDO VIAJES ESPAÑA</a>
-            <p class="mt-2">WhatsApp: <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20web%20y%20quiero%20cotizar%20un%20vuelo%20a%20Bolivia" class="text-white font-bold">+34 697 79 78 58</a> · <a href="mailto:info@iberomundoviajes.com">info@iberomundoviajes.com</a></p>
+            <p class="mt-2">WhatsApp: <a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" class="text-white font-bold">+34 697 79 78 58</a> · <a href="mailto:info@iberomundoviajes.com">info@iberomundoviajes.com</a></p>
             <p class="mt-2">Calle Imagen 3, Puente de Vallecas, 28018 Madrid · Todos los días 10:00 a 23:00 h</p>
         </div>
     </footer>
-<div style="text-align:center;padding:14px;font-family:system-ui"><strong>4,9 ★ en Google (47 reseñas)</strong><br>“Muy buena atención, diferentes alternativas de viajes y pagos.” · “Excelente atención y muy buenos precios.”</div><div style="text-align:center;padding:18px;font-family:system-ui"><a href="/aviso-legal">Aviso legal</a> · <a href="/politica-de-privacidad">Política de privacidad</a> · <a href="/politica-de-cookies">Política de cookies</a><br>IBEROMUNDO VIAJES · Calle Imagen 3, Puente de Vallecas, 28018 Madrid, España · info@iberomundoviajes.com</div></body>
+<div style="text-align:center;padding:18px 14px;font-family:system-ui,sans-serif"><p style="margin:0 0 10px"><strong>4,9 ★ en Google (47 reseñas)</strong><br>“Muy buena atención, diferentes alternativas de viajes y pagos.” · “Excelente atención y muy buenos precios.”</p><p style="margin:0 0 14px"><a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20Bolivia%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;font-weight:800;padding:11px 20px;border-radius:999px;text-decoration:none">WhatsApp +34 697 797 858</a></p><p style="margin:0"><a href="/aviso-legal">Aviso legal</a> · <a href="/politica-de-privacidad">Política de privacidad</a> · <a href="/politica-de-cookies">Política de cookies</a><br>IBEROMUNDO VIAJES · Calle Imagen 3, Puente de Vallecas, 28018 Madrid, España · info@iberomundoviajes.com</p></div></body>
 </html>
