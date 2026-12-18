@@ -1378,7 +1378,7 @@ document.getElementById('ic-save').onclick=function(){set(document.getElementByI
             document.getElementById('monthlyEstimate').textContent = PlanIberomundo.money(amounts[0]) + '/mes';
             document.getElementById('calcMonths').textContent = selectedMonths;
             const waMsg = `Hola Iberomundo Viajes, usé el simulador para un vuelo de ${amount}€ en ${selectedMonths} meses con Fliinow. Quisiera consultar disponibilidad.`;
-            document.getElementById('calcWhatsappLink').href = `https://wa.me/34697797858?text=Hola%2C%20vi%20la%20portada%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos
+            document.getElementById('calcWhatsappLink').href = 'https://wa.me/34697797858?text=' + encodeURIComponent(waMsg);
         }
 
         // Manejo del formulario de búsqueda de vuelos
@@ -1454,5 +1454,24 @@ document.getElementById('ic-save').onclick=function(){set(document.getElementByI
             document.getElementById('returnDate').min = today;
         });
     </script>
-<div style="text-align:center;padding:18px 14px;font-family:system-ui,sans-serif"><p style="margin:0 0 10px"><strong>4,9 ★ en Google (47 reseñas)</strong><br>“Muy buena atención, diferentes alternativas de viajes y pagos.” · “Excelente atención y muy buenos precios.”</p><p style="margin:0 0 14px"><a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20portada%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;font-weight:800;padding:11px 20px;border-radius:999px;text-decoration:none">WhatsApp +34 697 797 858</a></p><p style="margin:0"><a href="/aviso-legal">Aviso legal</a> · <a href="/politica-de-privacidad">Política de privacidad</a> · <a href="/politica-de-cookies">Política de cookies</a><br>IBEROMUNDO VIAJES · Calle Imagen 3, Puente de Vallecas, 28018 Madrid, España · info@iberomundoviajes.com</p></div></body>
+<div style="text-align:center;padding:18px 14px;font-family:system-ui,sans-serif"><p style="margin:0 0 10px"><strong>4,9 ★ en Google (47 reseñas)</strong><br>“Muy buena atención, diferentes alternativas de viajes y pagos.” · “Excelente atención y muy buenos precios.”</p><p style="margin:0 0 14px"><a href="https://wa.me/34697797858?text=Hola%2C%20vi%20la%20portada%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;font-weight:800;padding:11px 20px;border-radius:999px;text-decoration:none">WhatsApp +34 697 797 858</a></p><p style="margin:0"><a href="/aviso-legal">Aviso legal</a> · <a href="/politica-de-privacidad">Política de privacidad</a> · <a href="/politica-de-cookies">Política de cookies</a><br>IBEROMUNDO VIAJES · Calle Imagen 3, Puente de Vallecas, 28018 Madrid, España · info@iberomundoviajes.com</p></div><!-- Buscador naranja blindado: independiente de GA4/cookies/no_ga -->
+<script>
+window.toggleTripType=function(type){var c=document.getElementById('returnDateContainer'),i=document.getElementById('returnDate');if(!c||!i)return;if(type==='oneway'){c.style.opacity='0.4';i.disabled=true;i.required=false;}else{c.style.opacity='1';i.disabled=false;i.required=true;}};
+window.handleFlightSearch=function(e){if(e&&e.preventDefault)e.preventDefault();
+function v(id){var el=document.getElementById(id);return el?String(el.value||'').trim():'';}
+var tt=document.querySelector('input[name="tripType"]:checked');
+var trip=tt?tt.value:'roundtrip';
+var msg='Hola Iberomundo Viajes, deseo cotizar un vuelo con las siguientes especificaciones:\n\n'
++'Origen: '+v('origin')+'\nDestino: '+v('destination')+'\nFecha de Ida: '+v('departDate')+'\n'
++(trip==='roundtrip'?'Fecha de Vuelta: '+v('returnDate')+'\n':'Tipo de Viaje: Solo ida\n')
++'Pasajeros: '+v('passengers')+'\nModalidad de Pago: '+v('paymentPref')+'\n\n'
++'Por favor, as\u00edgnenme un agente comercial para ver ofertas disponibles.\nWeb: /';
+var url='https://wa.me/34697797858?text='+encodeURIComponent(msg);
+try{var b=document.getElementById('modalWhatsappBtn');if(b)b.href=url;}catch(err){}
+if(typeof gtag==='function'){try{gtag('event','click_whatsapp',{page_path:location.pathname,ruta_origen:'/'});}catch(err){}}
+var w=null;try{w=window.open(url,'_blank');}catch(err){}
+if(!w){window.location.href=url;}
+return false;};
+</script>
+</body>
 </html>

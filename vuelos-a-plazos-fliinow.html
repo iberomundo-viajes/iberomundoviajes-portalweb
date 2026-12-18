@@ -505,7 +505,7 @@ document.getElementById('ic-save').onclick=function(){set(document.getElementByI
             document.getElementById('breakdownTotal').textContent = PlanIberomundo.money(cents);
             PlanIberomundo.direct(cents, selectedMonths, 'mi vuelo');
             const waMsg = `Hola Iberomundo Viajes, calculé un vuelo de ${amount}€ en ${selectedMonths} meses con Fliinow, sin recargo en el simulador, y quiero cotizar.`;
-            document.getElementById('calcWhatsappLink').href = `https://wa.me/34697797858?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20vuelos%20a%20plazos%20en%20la%20web%20de%20Iberomundo%20Viajes%20y%20quiero%20cotizar%20un%20vuelo%20a%20plazos
+            document.getElementById('calcWhatsappLink').href = 'https://wa.me/34697797858?text=' + encodeURIComponent(waMsg);
         }
 
         updateCalculator(); function toggleFaq(id) {
